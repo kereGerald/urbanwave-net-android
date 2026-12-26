@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1090388180596",
+    "project_id": "urbanwave-1a01a",
+    "storage_bucket": "urbanwave-1a01a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1090388180596:android:2190adec83825328789b21",
+        "android_client_info": {
+          "package_name": "com.urbanwave.net"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1yi0v6RbQ3SdsmH6E_yGt7DZ7vVujtFY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
