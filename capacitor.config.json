@@ -3,7 +3,7 @@
   "appName": "UrbanWave Net",
   "webDir": "www",
   "server": {
-    "url": "https://urbanwave-billingsystem.onrender.com",
+    "url": "https://urbanwavenet.ubwportal.workers.dev",
     "cleartext": false,
     "errorPath": "offline.html"
   },
