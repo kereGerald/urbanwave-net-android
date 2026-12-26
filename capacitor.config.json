@@ -4,7 +4,8 @@
   "webDir": "www",
   "server": {
     "url": "https://urbanwave-billingsystem.onrender.com",
-    "cleartext": false
+    "cleartext": false,
+    "errorPath": "offline.html"
   },
   "android": {
     "allowMixedContent": false

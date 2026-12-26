@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>No connection</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at top,#0b3b39,#030807 65%);color:#eafffb;font-family:sans-serif;text-align:center}
+div{margin:24px;padding:32px 24px;border-radius:20px;background:rgba(255,255,255,.06);border:1px solid rgba(64,224,208,.3)}
+h1{font-size:22px;color:#40e0d0}
+p{opacity:.8;line-height:1.5}
+button{margin-top:12px;padding:14px 36px;border:0;border-radius:30px;background:#40e0d0;color:#02110f;font-size:16px;font-weight:bold}
+</style></head><body>
+<div>
+<h1>No connection</h1>
+<p>UrbanWave Net can't be reached. Check your internet and try again.</p>
+<button onclick="retry()">Retry</button>
+</div>
+<script>
+function retry(){location.replace("https://urbanwave-billingsystem.onrender.com/")}
+addEventListener("online",retry)
+</script>
+</body></html>
